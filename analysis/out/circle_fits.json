@@ -1,0 +1,46 @@
+{
+ "fit5_tiff": {
+  "max_circle": [
+   2182,
+   1933,
+   1049.080073206998
+  ],
+  "bbox": [
+   592,
+   594,
+   3783,
+   3267
+  ],
+  "bbox_center": [
+   2187.5,
+   1930.5
+  ],
+  "bbox_center_radius_median": 1370.0,
+  "bbox_center_radius_p05": 1068.0,
+  "bbox_center_radius_min": 1048.0,
+  "maxcenter_radius_median": 1368.0,
+  "maxcenter_radius_p05": 1068.0
+ },
+ "fit10": {
+  "max_circle": [
+   1677,
+   1641,
+   1003.57610573389
+  ],
+  "bbox": [
+   610,
+   612,
+   2695,
+   2695
+  ],
+  "bbox_center": [
+   1652.5,
+   1653.5
+  ],
+  "bbox_center_radius_median": 1040.0,
+  "bbox_center_radius_p05": 1032.0,
+  "bbox_center_radius_min": 980.0,
+  "maxcenter_radius_median": 1036.0,
+  "maxcenter_radius_p05": 1012.0
+ }
+}
